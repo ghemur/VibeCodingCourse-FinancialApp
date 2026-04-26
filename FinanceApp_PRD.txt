@@ -1,0 +1,6 @@
+I want to build an app using Claude Code.
+The app hould be able to do the following:
+- Track my income and my expenses (I will enter these manually).
+- Think about all the important things like subsriptions, food, gas, entertainment, vacations, etc.
+- Track my stock portfolio. For that, I will enter the symbols and number of stocks I own, and the tracking should be daily.
+Create a PRD (Product Requirements Document).

@@ -1,0 +1,27 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Transaction {
+  id          String   @id @default(uuid())
+  date        DateTime
+  amount      Float
+  type        String
+  category    String
+  isRecurring Boolean  @default(false)
+  description String?
+  createdAt   DateTime @default(now())
+}
+
+model Holding {
+  id        String   @id @default(uuid())
+  symbol    String   @unique
+  quantity  Float
+  lastPrice Float    @default(0)
+  updatedAt DateTime @updatedAt
+}
